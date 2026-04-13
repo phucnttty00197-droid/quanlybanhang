@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="2.2" xmlns="http://xmlns.jcp.org/xml/ns/persistence">
+  <persistence-unit name="vn.ptit_DATN_jar_1.0-SNAPSHOTPU" transaction-type="RESOURCE_LOCAL">
+    <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+    <class>vn.ptit.datn.model.ChiTietHoaDon</class>
+    <class>vn.ptit.datn.model.HoaDon</class>
+    <class>vn.ptit.datn.model.ChiTietUuDai</class>
+    <class>vn.ptit.datn.model.NhanVien</class>
+    <class>vn.ptit.datn.model.UuDai</class>
+    <class>vn.ptit.datn.model.SanPham</class>
+    <class>vn.ptit.datn.model.TaiKhoan</class>
+    <properties>
+      <property name="javax.persistence.jdbc.url" value="jdbc:sqlserver://localhost:1433;databaseName=DATN;encrypt=true;trustServerCertificate=true;"/>
+      <property name="javax.persistence.jdbc.user" value="sa"/>
+      <property name="javax.persistence.jdbc.driver" value="com.microsoft.sqlserver.jdbc.SQLServerDriver"/>
+      <property name="javax.persistence.jdbc.password" value="123"/>
+    </properties>
+  </persistence-unit>
+</persistence>
